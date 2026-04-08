@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/madexp10/static/css/main.d8329575.css",
+    "main.js": "/madexp10/static/js/main.15eab83b.js",
+    "index.html": "/madexp10/index.html",
+    "main.d8329575.css.map": "/madexp10/static/css/main.d8329575.css.map",
+    "main.15eab83b.js.map": "/madexp10/static/js/main.15eab83b.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d8329575.css",
+    "static/js/main.15eab83b.js"
+  ]
+}
